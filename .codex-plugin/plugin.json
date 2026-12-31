@@ -1,0 +1,30 @@
+{
+  "name": "reconstruct",
+  "version": "0.2.0",
+  "description": "Explore published products with Reconstruct MCP and four skills. Generate and integrate code, map design tokens, export web designs to Figma or Penpot, and compare your implementation with a reference.",
+  "author": {
+    "name": "Cryptify",
+    "url": "https://reconstruct.dev"
+  },
+  "homepage": "https://reconstruct.dev/docs/connect-ai-agents",
+  "repository": "https://github.com/cryptify-corporation/reconstruct-chatgpt-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "reconstruct",
+    "mcp",
+    "ui",
+    "design",
+    "frontend",
+    "mobile",
+    "design-system",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Reconstruct",
+    "shortDescription": "Reconstruct code, tokens and editable designs",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.svg"
+  }
+}
